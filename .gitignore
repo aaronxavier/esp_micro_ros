@@ -1,0 +1,7 @@
+.pio
+.vscode/browse.vc.db
+.vscode/c_cpp_properties.json
+.vscode/extensions.json
+.vscode/launch.json
+.vscode/settings.json
+include/secrets.h
